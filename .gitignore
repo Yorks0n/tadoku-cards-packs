@@ -1,0 +1,3 @@
+# Large .tadokupack archives are hosted in GitHub Releases, not Git history
+dist/
+.DS_Store
